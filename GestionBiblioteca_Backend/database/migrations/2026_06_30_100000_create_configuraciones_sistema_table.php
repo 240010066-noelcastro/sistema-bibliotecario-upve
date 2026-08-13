@@ -10,9 +10,9 @@ return new class extends Migration
     {
         Schema::create('configuraciones_sistema', function (Blueprint $table) {
             $table->id('Config_ID');
-            $table->string('Modulo', 50)->comment('Ej: Sanciones, Catalogo');
-            $table->string('Clave', 100)->comment('Ej: tipos_sancion, mensaje_legal');
-            $table->json('Valor')->comment('Arreglo de opciones o texto');
+            $table->string('Modulo', 50)->comment('');
+            $table->string('Clave', 100)->comment('');
+            $table->json('Valor')->comment('');
             $table->timestamps();
 
             // Evitar duplicados exactos
